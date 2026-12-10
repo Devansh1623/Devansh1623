@@ -8,17 +8,15 @@
 </p>
 
 ## 📌 About Me
-- 3rd Year B.Tech cse student
+- 4rd Year B.Tech cse student
 - currently learning about agentic ai and automations
 
 
 ## 🧠 My Focus Areas
 - Web development
 - Ai/Ml
-- DevOps
 - Agentic Ai
 - Ai based automations
-- Vibe-Coding
 
 
 ## 📊 GitHub Stats & Trophies
