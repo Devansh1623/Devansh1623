@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hrt", "ja": "東京", "station": "TOKYO", "name": "HRT AI Inspection", "tag": "Computer vision · Team of 4",
+    "line": "Finds cracks in flooded tunnels", "url": "https://hrt-ai-inspection-system.vercel.app/", "code": "https://github.com/shshshagun/hrt-ai-inspection-system",
+    "about": "AI defect detection for underwater ROV surveys of hydroelectric Head Race Tunnels. My part: YOLOv8n-seg in the browser via ONNX Runtime Web, a MobileNetV3 crack-verification stage with an engineer review queue, the Three.js 3D inspection viewer, Node.js/Express APIs with PDF/CSV reports, and \"Ask HRT\", a Gemini assistant with tools and Groq failover.",
+    "stack": "YOLOv8, ONNX Runtime Web, FastAPI, Three.js, Node.js, PostgreSQL, Gemini / Groq"
+  },
+  {
+    "id": "glof", "ja": "富士山", "station": "MT FUJI", "name": "GLOFWatch", "tag": "Real-time ML · Minor project",
+    "line": "Early warning for glacial floods", "url": "https://glof-frontend.onrender.com/", "code": "https://github.com/Devansh1623/GLOF-Early-Warning-System",
+    "about": "Prototype early-warning system for 12 glacial lakes in the Indian Himalayas, co-built with a teammate. I built the Flask telemetry API (500+ readings/min), live updates over SSE + Redis pub/sub, Celery alerts, PWA Web Push and Twilio SMS, an EN/HI/NE language switcher, the GLOF-Bot Gemini chatbot and the Render deployment with CI.",
+    "stack": "Flask, XGBoost, Redis, Celery, React, Docker"
+  },
+  {
+    "id": "pulse", "ja": "京都", "station": "KYOTO", "name": "PulseRetain", "tag": "Data science · Solo",
+    "line": "Predicts which customers leave", "url": "https://github.com/Devansh1623/PulseRetain", "code": "https://github.com/Devansh1623/PulseRetain",
+    "about": "SaaS churn prediction built solo: a Pandas ETL pipeline into a SQLite warehouse, Logistic Regression / Random Forest / Gradient Boosting / TensorFlow Wide &amp; Deep compared on ROC-AUC and F1, and a Streamlit dashboard with cohort heatmaps and a high-risk watchlist.",
+    "stack": "Pandas, scikit-learn, TensorFlow, SQL, Streamlit"
+  },
+  {
+    "id": "aegis", "ja": "嵐山", "station": "ARASHIYAMA", "name": "Aegis", "tag": "Cybersecurity",
+    "line": "Breach and malicious URL checks", "url": "https://breach-detector.onrender.com/", "code": "https://github.com/Devansh1623",
+    "about": "Full-stack security dashboard: email breach checks, malicious URL scanning, IP intelligence and OWASP vulnerability scanning in one platform, with JWT auth and a modular API design.",
+    "stack": "React, Node.js, Express, MongoDB, JWT"
+  },
+  {
+    "id": "quiz", "ja": "奈良", "station": "NARA", "name": "GenZ Quiz Trivia", "tag": "Frontend app",
+    "line": "A quick React quiz", "url": "https://gen-z-quiz-react-app.vercel.app/", "code": "https://github.com/Devansh1623",
+    "about": "Responsive React quiz SPA with dynamic question rendering, client-side scoring and a clean component architecture. Deployed on Vercel.",
+    "stack": "React, JavaScript, CSS3, Vercel"
+  }
+]
